@@ -2,10 +2,10 @@
 /**
  * ------------------------------------------------------------------------------
  * Plugin Name:		Contact Forms
- * Description:		Create simple contact forms using the simple contact-form shortcode; supports multiple contact forms on a page.
- * Version:			2.1.0
+ * Description:		Create contact forms using the simple-contact-form shortcode.
+ * Version:			2.1.1
  * Requires CP:		1.0
- * Requires PHP:	7.4
+ * Requires PHP:	8.2
  * Author:			azurecurve
  * Author URI:		https://development.azurecurve.co.uk/classicpress-plugins/
  * Plugin URI:		https://development.azurecurve.co.uk/classicpress-plugins/contact-forms/
