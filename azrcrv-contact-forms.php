@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Contact Forms
  * Description:		Create contact forms using the simple-contact-form shortcode.
- * Version:			2.1.1
+ * Version:			2.1.2
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve

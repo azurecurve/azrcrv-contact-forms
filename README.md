@@ -46,6 +46,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.1.2](https://github.com/azurecurve/azrcrv-contact-forms/releases/tag/v2.1.2)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.1.1](https://github.com/azurecurve/azrcrv-contact-forms/releases/tag/v2.1.1)
 
 * Update readme.md and remove readme.txt (not required for ClassicPress).
